@@ -32,6 +32,15 @@ The flasher works at 9600 baud. Chargers on the bus of an EdgeTech site controll
 
 **If an update is interrupted** (power, cable, network), the charger stays in its bootloader: it does not charge, and it answers only on address 240. Run the flasher again. It finds no application, takes the "already in bootloader mode?" path and finishes the update. On our bench we stopped an update halfway, and the second run completed normally.
 
+## Python flasher
+
+[tools/python-flasher](../../tools/python-flasher/) does the same in Python (pymodbus), takes any `.hex` file directly, and can also connect over TCP: to a Modbus TCP gateway, or with `--rtu-over-tcp` to a gateway in transparent mode, without a virtual COM port.
+
+```sh
+python3 -m evse_flasher firmware.hex --serial COM5
+python3 -m evse_flasher firmware.hex --tcp 192.168.1.50:8899 --rtu-over-tcp
+```
+
 ## Over a network RS485 gateway
 
 You can also update a charger that is reachable only through an RS485-to-Ethernet gateway (for example an Elfin EW11), without opening the charge point. We tested this on our bench, and a user has updated his wallbox this way over an EW11.

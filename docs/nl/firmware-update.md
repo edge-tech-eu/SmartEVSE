@@ -32,6 +32,15 @@ De flasher werkt op 9600 baud. Laders op de bus van een EdgeTech-sitecontroller 
 
 **Als een update wordt onderbroken** (stroom, kabel, netwerk), blijft de lader in de bootloader staan: hij laadt niet en antwoordt alleen op adres 240. Start de flasher opnieuw. Die vindt geen applicatie, neemt het pad "already in bootloader mode?" en maakt de update af. Op onze testopstelling hebben we een update halverwege afgebroken; de tweede poging verliep normaal.
 
+## Python-flasher
+
+[tools/python-flasher](../../tools/python-flasher/) doet hetzelfde in Python (pymodbus), neemt elk `.hex`-bestand direct, en kan ook via TCP verbinden: met een Modbus TCP-gateway, of met `--rtu-over-tcp` met een gateway in transparante modus, zonder virtuele COM-poort.
+
+```sh
+python3 -m evse_flasher firmware.hex --serial COM5
+python3 -m evse_flasher firmware.hex --tcp 192.168.1.50:8899 --rtu-over-tcp
+```
+
 ## Via een RS485-netwerkgateway
 
 Je kunt ook een lader bijwerken die alleen bereikbaar is via een RS485-naar-Ethernet-gateway (bijvoorbeeld een Elfin EW11), zonder het laadpunt te openen. We hebben dit op onze testopstelling getest, en een gebruiker heeft zijn wallbox zo bijgewerkt via een EW11.

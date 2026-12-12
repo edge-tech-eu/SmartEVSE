@@ -39,7 +39,7 @@ The EVSE-C-3x32A is a Mode 3 AC charge controller for one charge point, up to 3 
 | [Electricity-price schedule](examples/electricity-price-schedule/) | Fetch day-ahead prices to charge when power is cheap |
 | [NFC card reader](examples/nfc-reader/) | Read card IDs from the EVSE-X-NFC (Arduino and Python) |
 
-[tools/modbus-tool](tools/modbus-tool/) is a Python tool to test the charge controller from a PC.
+[tools/modbus-tool](tools/modbus-tool/) is a Python tool to test the charge controller from a PC. [tools/python-flasher](tools/python-flasher/) updates its firmware, over serial or TCP.
 
 ## Hardware
 
@@ -62,7 +62,7 @@ Open source, in two parts:
 - **Documentation, images and hardware files** (`docs/`, `images/`, `hardware/`): [CC BY 4.0](LICENSE-docs.md).
 
 Exceptions: files with their own licence header keep it (the LilyGo driver files in the T-Panel examples are
-GPL-3.0). The charge controller firmware and the firmware flasher in the releases are not open source.
+GPL-3.0). The charge controller firmware and the Java firmware flasher in the releases are not open source; the Python flasher in [tools/python-flasher](tools/python-flasher/) is (MIT).
 
 ## Safety
 

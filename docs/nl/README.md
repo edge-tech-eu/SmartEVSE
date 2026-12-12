@@ -39,7 +39,7 @@ De EVSE-C-3x32A is een AC-laadmodule (Mode 3) voor één laadpunt, tot 3 × 32 A
 | [Laadschema op stroomprijs](../../examples/electricity-price-schedule/) | Uurprijzen ophalen om te laden als stroom goedkoop is |
 | [NFC-kaartlezer](../../examples/nfc-reader/) | Kaart-ID's uitlezen van de EVSE-X-NFC (Arduino en Python) |
 
-[tools/modbus-tool](../../tools/modbus-tool/) is een Python-tool om de laadmodule vanaf een pc te testen.
+[tools/modbus-tool](../../tools/modbus-tool/) is een Python-tool om de laadmodule vanaf een pc te testen. [tools/python-flasher](../../tools/python-flasher/) werkt de firmware bij, via serieel of TCP.
 
 ## Hardware
 
@@ -62,7 +62,7 @@ Open source, in twee delen:
 - **Documentatie, afbeeldingen en hardwarebestanden** (`docs/`, `images/`, `hardware/`): [CC BY 4.0](../../LICENSE-docs.md).
 
 Uitzonderingen: bestanden met een eigen licentiekop houden die (de LilyGo-driverbestanden in de T-Panel-voorbeelden
-zijn GPL-3.0). De firmware van de laadmodule en de firmware-flasher in de releases zijn geen open source.
+zijn GPL-3.0). De firmware van de laadmodule en de Java-firmware-flasher in de releases zijn geen open source; de Python-flasher in [tools/python-flasher](../../tools/python-flasher/) wel (MIT).
 
 ## Veiligheid
 

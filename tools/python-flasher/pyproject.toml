@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evse-modbus-flasher"
+version = "0.1.0"
+description = "Python EVSE firmware flasher over Modbus RTU (serial) and Modbus-TCP"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pymodbus>=3.6.0",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+evse-flasher = "evse_flasher.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evse_flasher*"]
