@@ -117,10 +117,10 @@ The state register is 1-indexed. Voltage and current registers are only meaningf
 | `0x0205` | Led | 1 | `0` onboard GRB LED, `1` addressable LED strip (36 LEDs) |
 | `0x0206` | Condition | 1 | Conditional response |
 | `0x0207` | UBRR | 1 | Baud-rate register (`0x33` = 19200) |
-| `0x0208` | CPDisconnectTime | 1 | CP disconnect duration, ms |
-| `0x0209` | TimeBeforeCPDisconnect | 1 | Wait after advertising current before checking state C, ms |
+| `0x0208` | CPDisconnectTime | 1 | CP disconnect duration in ms, for the relay (settings bit 3) and EV40; default 3000 |
+| `0x0209` | TimeBeforeCPDisconnect | 1 | Automatic CP disconnect (settings bit 4): wait in ms after the car enters state B before the disconnect, default 30000. If the car is still in state B at the end, one disconnect follows |
 | `0x020A` L | CPType | ½ | `0` normal, `1` A1/B1 pilot levels |
-| `0x020A` H | CPDisconnectType | ½ | `0` EV40, `1` extended EV40 |
+| `0x020A` H | CPDisconnectType | ½ | Software disconnect (settings bit 5): `0` EV40 (−12 V for CPDisconnectTime), `1` 343S unplug/replug sequence (+12 V 3 s, −12 V 4 s, +12 V 3 s) |
 
 ### Settings bitfield (0x0204)
 

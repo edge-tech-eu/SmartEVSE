@@ -117,10 +117,10 @@ Het state-register begint bij 1. Spannings- en stroomregisters zijn alleen zinvo
 | `0x0205` | Led | 1 | `0` GRB-led op de print, `1` adresseerbare ledstrip (36 leds) |
 | `0x0206` | Condition | 1 | Voorwaardelijk antwoord |
 | `0x0207` | UBRR | 1 | Baudrateregister (`0x33` = 19200) |
-| `0x0208` | CPDisconnectTime | 1 | Duur van de CP disconnect, ms |
-| `0x0209` | TimeBeforeCPDisconnect | 1 | Wachttijd na het doorgeven van stroom voordat op state C wordt gecontroleerd, ms |
+| `0x0208` | CPDisconnectTime | 1 | Duur van de CP disconnect in ms, voor het relais (settings bit 3) en EV40; standaard 3000 |
+| `0x0209` | TimeBeforeCPDisconnect | 1 | Automatische CP disconnect (settings bit 4): wachttijd in ms nadat de auto state B ingaat, vóór de disconnect, standaard 30000. Staat de auto aan het eind nog in state B, dan volgt één disconnect |
 | `0x020A` L | CPType | ½ | `0` normaal, `1` A1/B1-pilotniveaus |
-| `0x020A` H | CPDisconnectType | ½ | `0` EV40, `1` uitgebreide EV40 |
+| `0x020A` H | CPDisconnectType | ½ | Software-disconnect (settings bit 5): `0` EV40 (−12 V gedurende CPDisconnectTime), `1` 343S uittrek-/insteekreeks (+12 V 3 s, −12 V 4 s, +12 V 3 s) |
 
 ### Settings-bitveld (0x0204)
 
