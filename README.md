@@ -22,6 +22,7 @@ The EVSE-C-3x32A is a Mode 3 AC charge controller for one charge point, up to 3 
 | [Modbus register map](docs/en/modbus-registers.md) | Every register, state and error code, and a minimal control loop |
 | [Load balancing](docs/en/load-balancing.md) | Three ways: your own controller, evcc, or an EdgeTech site controller |
 | [EV wake-up](docs/en/ev-wake-up.md) | Waking cars that fall asleep during a charging pause (CP disconnect) |
+| [Firmware update](docs/en/firmware-update.md) | Updating the charge controller over Modbus, also through a network RS485 gateway |
 | [NFC card reader](docs/en/nfc-reader.md) | The EVSE-X-NFC option: wiring, configuration and the full register map |
 | [Build your own charge point](docs/en/diy-chargepoint.md) | The DIY kit, step by step ([Nederlands](docs/nl/diy-chargepoint.md)) |
 
@@ -47,7 +48,7 @@ The EVSE-C-3x32A is a Mode 3 AC charge controller for one charge point, up to 3 
 
 ## Firmware
 
-The firmware flasher is attached to the [releases](../../releases) of this repository. It updates the charge controller over Modbus.
+The firmware flasher is attached to the [releases](../../releases) of this repository. It updates the charge controller over Modbus, also through a network RS485 gateway: see [Firmware update](docs/en/firmware-update.md).
 
 ## Languages
 

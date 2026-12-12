@@ -22,6 +22,7 @@ De EVSE-C-3x32A is een AC-laadmodule (Mode 3) voor één laadpunt, tot 3 × 32 A
 | [Modbus-registeroverzicht](modbus-registers.md) | Elk register, elke state en foutcode, en een minimale regellus |
 | [Load balancing](load-balancing.md) | Drie manieren: je eigen controller, evcc of een EdgeTech-wifi-module |
 | [EV wake-up](ev-wake-up.md) | Auto's wekken die in slaap vallen tijdens een laadpauze (CP disconnect) |
+| [Firmware-update](firmware-update.md) | De laadmodule bijwerken via Modbus, ook via een RS485-netwerkgateway |
 | [NFC-kaartlezer](nfc-reader.md) | De optie EVSE-X-NFC: aansluiten, instellen en het volledige registeroverzicht |
 | [Bouw je eigen laadpunt](diy-chargepoint.md) | De doe-het-zelf-kit (DHZ), stap voor stap |
 
@@ -47,7 +48,7 @@ De EVSE-C-3x32A is een AC-laadmodule (Mode 3) voor één laadpunt, tot 3 × 32 A
 
 ## Firmware
 
-De firmware-flasher hangt bij de [releases](https://github.com/edge-tech-eu/SmartEVSE/releases) van deze repository. Hij werkt de laadmodule bij via Modbus.
+De firmware-flasher hangt bij de [releases](https://github.com/edge-tech-eu/SmartEVSE/releases) van deze repository. Hij werkt de laadmodule bij via Modbus, ook via een RS485-netwerkgateway: zie [Firmware-update](firmware-update.md).
 
 ## Talen
 
